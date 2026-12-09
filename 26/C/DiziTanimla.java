@@ -1,12 +1,15 @@
 public class DiziTanimla {
     public static void main(String[] args){
         String[] isimler = {"Zafer","Yaman","Zeyd","İlter","Görkem","Nisa Gülbanu","Berkay Can"};
+        int siraNo, karakterSayi;
         System.out.println("Eleman Sayısı: " + isimler.length);
         System.out.println("--------------------------------");
         System.out.println("-------    Elemanlar     -------");
         System.out.println("--------------------------------");
         for(int i=0;i<isimler.length;i++){
-            System.out.println((i+1) + ". " + isimler[i] + "(" + isimler[i].length() +")");
+            siraNo = i+1;
+            karakterSayi = isimler[i].length();
+            System.out.println(siraNo + ". " + isimler[i] + "(" + karakterSayi +")");
         }
     }
 }
