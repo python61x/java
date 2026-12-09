@@ -6,7 +6,7 @@ public class DiziTanimla {
         System.out.println("-------    Elemanlar     -------");
         System.out.println("--------------------------------");
         for(int i=0;i<isimler.length;i++){
-            System.out.println(i + isimler[i]);
+            System.out.println((i+1) + isimler[i]);
         }
     }
 }
