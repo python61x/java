@@ -45,14 +45,16 @@ public class GeriDonusum{
         System.out.println("q. Çıkış");
     }
     public static void veriGirisi(){
-        final int N = 3;
+        int N = 3;
         Scanner k   = new Scanner(System.in);
+        System.out.print("Kaç adet giriş yapacaksınız: ");
+        N = k.nextInt();
         String[] geriDonusumTurleriDizisi = new String[N];
         int[]  geriDonusumDegerleriDizisi = new int[N];
         for(int i=0;i<N;i++){
-            System.out.print("Tür: ");
+            System.out.print((i+1) + ". Tür: ");
             geriDonusumTurleriDizisi[i] = k.next();
-            System.out.print("Değer: ");
+            System.out.print((i+1) + ". Değer: ");
             geriDonusumDegerleriDizisi[i] = k.nextInt();
         }
         System.out.println(Arrays.toString(geriDonusumTurleriDizisi));
